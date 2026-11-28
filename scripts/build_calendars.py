@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FEED_URL = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
 NY, PARIS, UTC = ZoneInfo("America/New_York"), ZoneInfo("Europe/Paris"), timezone.utc
 KEEP_WEEKS = 8  # historique conservé dans les calendriers
+TAG = "#ECO"  # mot-clé à taper dans la recherche de l'agenda pour tout retrouver
 
 # --- Catalogue validé par Yanis -------------------------------------------------
 # key: (regex sur le titre FF, calendrier, titre affiché, durée min, alertes min, note)
@@ -117,7 +118,7 @@ def build_note(ev, context):
     pa, ny = start.astimezone(PARIS), start.astimezone(NY)
     head = dst_gap_warning(start) + f"🕒 {pa:%H:%M} heure de Paris ({ny:%H:%M} à New York)\n\n"
     tail = "\n\n🧭 Contexte de la semaine\n" + (ctx.strip() if ctx else "Contexte non ajouté cette semaine (voir le compte rendu du dimanche).")
-    return head + base + tail
+    return head + base + tail + f"\n\n🔎 Tape {TAG} dans la recherche de l'agenda pour voir toutes les publications."
 
 
 def ics(name, events, context):
@@ -129,7 +130,7 @@ def ics(name, events, context):
         s = datetime.strptime(ev["start_utc"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)
         e = s + timedelta(minutes=ev["duration"])
         L += ["BEGIN:VEVENT", f"UID:{ev['uid']}", f"DTSTAMP:{stamp}", f"DTSTART:{s:%Y%m%dT%H%M%SZ}",
-              f"DTEND:{e:%Y%m%dT%H%M%SZ}", f"SUMMARY:{esc(ev['title'])}", f"DESCRIPTION:{esc(build_note(ev, context))}"]
+              f"DTEND:{e:%Y%m%dT%H%M%SZ}", f"SUMMARY:{esc(ev['title'] + ' ' + TAG)}", f"DESCRIPTION:{esc(build_note(ev, context))}"]
         for m in ev["alarms"]:
             L += ["BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{esc(ev['title'])}", f"TRIGGER:-PT{m}M", "END:VALARM"]
         L.append("END:VEVENT")

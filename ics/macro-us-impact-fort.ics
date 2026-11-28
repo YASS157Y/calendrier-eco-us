@@ -9,10 +9,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pce-2026-11-25@macro-us-yanis
-DTSTAMP:20261128T161317Z
+DTSTAMP:20261128T165233Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
-SUMMARY:🇺🇸 PCE core – Inflation (oct.)
+SUMMARY:🇺🇸 PCE core – Inflation (oct.) #ECO
 DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que 
  ça mesure\nL'indice des prix PCE « core » : la mesure d'inflation PRÉ
  FÉRÉE de la Fed (sa cible de 2 % est définie sur cet indice).\n\n🔎 
@@ -27,7 +27,8 @@ DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que
  ses des ménages : une consommation très forte peut changer la lecture.\
  n• Le chiffre annuel est surtout comparé à la cible de 2 % de la Fed.
  \n\n🧭 Contexte de la semaine\nContexte non ajouté cette semaine (voir
-  le compte rendu du dimanche).
+  le compte rendu du dimanche).\n\n🔎 Tape #ECO dans la recherche de l'a
+ genda pour voir toutes les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 PCE core – Inflation (oct.)
@@ -41,10 +42,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gdp-2026-11-25@macro-us-yanis
-DTSTAMP:20261128T161317Z
+DTSTAMP:20261128T165233Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
-SUMMARY:🇺🇸 PIB – Croissance (2e estimation)
+SUMMARY:🇺🇸 PIB – Croissance (2e estimation) #ECO
 DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que 
  ça mesure\nLa croissance de l'économie américaine sur le trimestre (ry
  thme annualisé). Trois estimations successives : 1re\, 2e et finale.\n\n
@@ -61,7 +62,8 @@ DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que
  e principal : la « demande finale » est plus parlante.\n• Souvent pub
  lié en même temps que d'autres chiffres (inscriptions au chômage\, PCE
   trimestriel).\n\n🧭 Contexte de la semaine\nContexte non ajouté cette
-  semaine (voir le compte rendu du dimanche).
+  semaine (voir le compte rendu du dimanche).\n\n🔎 Tape #ECO dans la re
+ cherche de l'agenda pour voir toutes les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 PIB – Croissance (2e estimation)
@@ -75,10 +77,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nfp-2026-12-04@macro-us-yanis
-DTSTAMP:20261128T161317Z
+DTSTAMP:20261128T165233Z
 DTSTART:20261204T133000Z
 DTEND:20261204T140000Z
-SUMMARY:🇺🇸 NFP – Rapport sur l'emploi (nov.)
+SUMMARY:🇺🇸 NFP – Rapport sur l'emploi (nov.) #ECO
 DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que 
  ça mesure\nLe rapport mensuel sur l'emploi : créations d'emplois hors a
  griculture (NFP)\, taux de chômage et salaire horaire moyen. Tout sort e
@@ -103,7 +105,8 @@ DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que
  flation est repartie à la hausse et la Fed n'a pas baissé ses taux en o
  ctobre : un emploi solide renforcerait le camp de ceux qui veulent rester
   fermes (certains analystes évoquent même une hausse en décembre). La 
- prochaine réunion de la Fed approche.
+ prochaine réunion de la Fed approche.\n\n🔎 Tape #ECO dans la recherch
+ e de l'agenda pour voir toutes les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 NFP – Rapport sur l'emploi (nov.)

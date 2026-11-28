@@ -9,10 +9,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:claims-2026-11-25@macro-us-yanis
-DTSTAMP:20261128T161317Z
+DTSTAMP:20261128T165233Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
-SUMMARY:🇺🇸 Inscriptions hebdo au chômage
+SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
 DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que 
  ça mesure\nLe nombre de nouvelles inscriptions au chômage sur la semain
  e écoulée. Le thermomètre le plus rapide du marché du travail (chaque
@@ -29,7 +29,8 @@ DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que
  ée faussent les chiffres.\n• La semaine d'un NFP\, le marché peut sur
  -réagir le jeudi puis tout reprendre le vendredi.\n\n🧭 Contexte de la
   semaine\nContexte non ajouté cette semaine (voir le compte rendu du dim
- anche).
+ anche).\n\n🔎 Tape #ECO dans la recherche de l'agenda pour voir toutes 
+ les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 Inscriptions hebdo au chômage
@@ -38,10 +39,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jolts-2026-12-01@macro-us-yanis
-DTSTAMP:20261128T161317Z
+DTSTAMP:20261128T165233Z
 DTSTART:20261201T150000Z
 DTEND:20261201T151500Z
-SUMMARY:🇺🇸 JOLTS – Offres d'emploi (oct.)
+SUMMARY:🇺🇸 JOLTS – Offres d'emploi (oct.) #ECO
 DESCRIPTION:🕒 16:00 heure de Paris (10:00 à New York)\n\n📊 Ce que 
  ça mesure\nLe nombre d'offres d'emploi non pourvues aux États-Unis. C'e
  st la « demande » de travail des entreprises.\n\n🔎 COMMENT LE LIRE\n
@@ -62,7 +63,8 @@ DESCRIPTION:🕒 16:00 heure de Paris (10:00 à New York)\n\n📊 Ce que
  di). L'inflation américaine est remontée ces derniers mois et la Fed a 
  laissé ses taux inchangés en octobre : chaque chiffre d'emploi sera lu 
  à travers la question « la Fed peut-elle desserrer ou doit-elle rester 
- ferme ? ».
+ ferme ? ».\n\n🔎 Tape #ECO dans la recherche de l'agenda pour voir tou
+ tes les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 JOLTS – Offres d'emploi (oct.)
@@ -71,10 +73,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:claims-2026-12-03@macro-us-yanis
-DTSTAMP:20261128T161317Z
+DTSTAMP:20261128T165233Z
 DTSTART:20261203T133000Z
 DTEND:20261203T134500Z
-SUMMARY:🇺🇸 Inscriptions hebdo au chômage
+SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
 DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que 
  ça mesure\nLe nombre de nouvelles inscriptions au chômage sur la semain
  e écoulée. Le thermomètre le plus rapide du marché du travail (chaque
@@ -92,7 +94,8 @@ DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que
  -réagir le jeudi puis tout reprendre le vendredi.\n\n🧭 Contexte de la
   semaine\nSemaine qui suit Thanksgiving : chiffre souvent irrégulier. De
  rnier indice avant le rapport sur l'emploi de vendredi\, il sert à ajust
- er les paris sur le NFP.
+ er les paris sur le NFP.\n\n🔎 Tape #ECO dans la recherche de l'agenda 
+ pour voir toutes les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 Inscriptions hebdo au chômage
