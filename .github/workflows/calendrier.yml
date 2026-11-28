@@ -1,0 +1,37 @@
+name: Calendrier eco US
+
+on:
+  schedule:
+    # Dimanche 17:05 UTC (18:05 Paris l'hiver, 19:05 l'été) : nouvelle semaine
+    - cron: "5 17 * * 0"
+    # Du lundi au vendredi 05:05 UTC : mise à jour si un horaire change
+    - cron: "5 5 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: calendrier
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Générer les calendriers (2 essais)
+        run: |
+          python scripts/build_calendars.py || (sleep 120 && python scripts/build_calendars.py)
+      - name: Publier
+        run: |
+          git config user.name "calendrier-bot"
+          git config user.email "calendrier-bot@users.noreply.github.com"
+          git add ics data
+          if git diff --cached --quiet; then echo "Aucun changement"; exit 0; fi
+          git commit -m "Mise à jour automatique $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main
+          git push origin HEAD:main

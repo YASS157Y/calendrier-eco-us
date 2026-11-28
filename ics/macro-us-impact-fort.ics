@@ -1,40 +1,43 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Macro US//FR
+PRODID:-//Calendrier eco US//YASS157Y//FR
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
 X-WR-CALNAME:Macro US · Impact fort
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:nfp-2026-12-04@macro-us-yanis
-DTSTAMP:20261128T004217Z
+DTSTAMP:20261128T161210Z
 DTSTART:20261204T133000Z
 DTEND:20261204T140000Z
 SUMMARY:🇺🇸 NFP – Rapport sur l'emploi (nov.)
-DESCRIPTION:📊 Ce que ça mesure\nLe rapport mensuel sur l'emploi (nove
- mbre) : créations d'emplois hors agriculture (NFP)\, taux de chômage et
-  salaire horaire moyen. Tout sort en même temps à 14 h 30.\n\n🔎 COMM
- ENT LE LIRE\nLe marché attend un net ralentissement des embauches par ra
- pport au mois dernier\, avec un chômage stable. Donc :\n• NFP nettemen
- t au-dessus de l'attendu + salaires en hausse → économie qui tient\, r
- isque d'inflation → la Fed reste ferme → dollar ↑\, taux ↑\, Nasd
- aq ↓\, or ↓.\n• NFP en dessous + chômage qui monte → refroidisse
- ment confirmé → baisse des taux plus probable → dollar ↓\, Nasdaq 
- ↑\, or ↑.\n• Signaux contradictoires (ex. NFP fort mais chômage en
-  hausse) → mouvements en zigzag : attends que la tendance se dessine.\n
- • Le SALAIRE HORAIRE est souvent aussi important que le NFP en ce momen
- t : c'est lui qui alimente l'inflation. Salaires au-dessus de l'attendu =
-  lecture « hawkish » même avec un NFP faible.\n\n💹 Ce qui réagit\n
- Tout : dollar (DXY\, EUR/USD\, USD/JPY)\, taux à 2 et 10 ans\, Nasdaq / 
- S&P 500\, or\, Bitcoin.\n\n⚠️ Pièges\n• RÉVISIONS des deux mois p
- récédents : une grosse révision à la baisse peut annuler un bon chiff
- re du mois.\n• Les 1 à 5 premières minutes = spread énorme\, mèches
-  dans les deux sens\, faux départs. Éviter d'entrer pile à 14 h 30.\n
- • Le marché ouvre à 15 h 30 : une deuxième vague de mouvement est fr
- équente à l'ouverture.\n\n🧭 Contexte de la semaine\nC'est LE chiffre
-  de la semaine. L'inflation américaine est repartie à la hausse ces der
- niers mois et la Fed n'a pas baissé ses taux en octobre : un emploi soli
- de renforcerait le camp de ceux qui veulent rester fermes (certains analy
- stes parlent même d'une hausse en décembre). La prochaine réunion de l
- a Fed approche\, ce rapport pèsera lourd dans sa décision.
+DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que 
+ ça mesure\nLe rapport mensuel sur l'emploi : créations d'emplois hors a
+ griculture (NFP)\, taux de chômage et salaire horaire moyen. Tout sort e
+ n même temps.\n\n🔎 COMMENT LE LIRE\n• NFP nettement au-dessus de l'
+ attendu + salaires en hausse → économie qui tient\, risque d'inflation
+  → la Fed reste ferme → dollar ↑\, taux ↑\, Nasdaq ↓\, or ↓.\
+ n• NFP en dessous + chômage qui monte → refroidissement confirmé 
+ → baisse des taux plus probable → dollar ↓\, Nasdaq ↑\, or ↑.\n
+ • Signaux contradictoires (ex. NFP fort mais chômage en hausse) → mo
+ uvements en zigzag : attends que la tendance se dessine.\n• Le SALAIRE 
+ HORAIRE compte souvent autant que le NFP : c'est lui qui alimente l'infla
+ tion. Salaires au-dessus de l'attendu = lecture « hawkish » même avec 
+ un NFP faible.\n\n💹 Ce qui réagit\nTout : dollar (DXY\, EUR/USD\, USD
+ /JPY)\, taux à 2 et 10 ans\, Nasdaq / S&P 500\, or\, Bitcoin.\n\n⚠️ 
+ Pièges\n• RÉVISIONS des deux mois précédents : une grosse révision
+  à la baisse peut annuler un bon chiffre du mois.\n• Les 1 à 5 premi
+ ères minutes = spread énorme\, mèches dans les deux sens\, faux dépar
+ ts. Éviter d'entrer pile à l'heure.\n• Deuxième vague de mouvement f
+ réquente à l'ouverture de Wall Street (15 h 30 Paris en temps normal).\
+ n\n🧭 Contexte de la semaine\nC'est LE chiffre de la semaine. Le march
+ é attend un net ralentissement des embauches et un chômage stable. L'in
+ flation est repartie à la hausse et la Fed n'a pas baissé ses taux en o
+ ctobre : un emploi solide renforcerait le camp de ceux qui veulent rester
+  fermes (certains analystes évoquent même une hausse en décembre). La 
+ prochaine réunion de la Fed approche.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 NFP – Rapport sur l'emploi (nov.)

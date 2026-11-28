@@ -1,35 +1,39 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Macro US//FR
+PRODID:-//Calendrier eco US//YASS157Y//FR
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
 X-WR-CALNAME:Macro US · Impact moyen
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:jolts-2026-12-01@macro-us-yanis
-DTSTAMP:20261128T004217Z
+DTSTAMP:20261128T161210Z
 DTSTART:20261201T150000Z
 DTEND:20261201T151500Z
 SUMMARY:🇺🇸 JOLTS – Offres d'emploi (oct.)
-DESCRIPTION:📊 Ce que ça mesure\nLe nombre d'offres d'emploi non pourv
- ues aux États-Unis (octobre). C'est la « demande » de travail des entr
- eprises.\n\n🔎 COMMENT LE LIRE\n• Au-dessus de l'attendu → marché 
- du travail encore tendu → pression sur les salaires → la Fed a moins 
- de raisons de baisser ses taux (voire plus de raisons de rester ferme). L
- ecture plutôt haussière pour le dollar\, baissière pour le Nasdaq et l
- 'or.\n• En dessous → les entreprises lèvent le pied sur l'embauche 
- → refroidissement → scénario de baisse des taux plus crédible. Doll
- ar plus faible\, actions tech et or soutenus.\n• Regarde aussi le taux 
- de démissions (« quits ») dans le détail : s'il baisse\, les salarié
- s n'osent plus changer d'emploi = signe de faiblesse.\n• Cette semaine\
- , il sert de « mise en bouche » avant le NFP de vendredi.\n\n💹 Ce qu
- i réagit\nDollar (DXY\, EUR/USD)\, taux à 10 ans\, Nasdaq / S&P 500\, o
- r.\n\n⚠️ Pièges\n• Il porte sur octobre : donnée avec un mois de 
- retard de plus que le NFP.\n• Publié à la même heure que l'ISM manuf
- acturier (16 h) : les deux chiffres se mélangent dans la réaction\, ne 
- conclus pas trop vite.\n• Révisions fréquentes du mois précédent.\n
- \n🧭 Contexte de la semaine\nSemaine centrée sur l'emploi (JOLTS mardi
- \, inscriptions jeudi\, NFP vendredi). L'inflation reste le sujet qui fâ
- che : le marché va lire chaque chiffre d'emploi à travers « la Fed peu
- t-elle desserrer ou doit-elle rester ferme ? ».
+DESCRIPTION:🕒 16:00 heure de Paris (10:00 à New York)\n\n📊 Ce que 
+ ça mesure\nLe nombre d'offres d'emploi non pourvues aux États-Unis. C'e
+ st la « demande » de travail des entreprises.\n\n🔎 COMMENT LE LIRE\n
+ • Au-dessus de l'attendu → marché du travail encore tendu → pressi
+ on sur les salaires → la Fed a moins de raisons de baisser ses taux. Pl
+ utôt haussier pour le dollar\, baissier pour le Nasdaq et l'or.\n• En 
+ dessous → les entreprises lèvent le pied sur l'embauche → refroidiss
+ ement → baisse des taux plus crédible. Dollar plus faible\, tech et or
+  soutenus.\n• Regarde aussi le taux de démissions (« quits ») : s'il
+  baisse\, les salariés n'osent plus changer d'emploi = signe de faibless
+ e.\n• Souvent une « mise en bouche » avant le NFP de la même semaine
+ .\n\n💹 Ce qui réagit\nDollar (DXY\, EUR/USD)\, taux à 10 ans\, Nasda
+ q / S&P 500\, or.\n\n⚠️ Pièges\n• Donnée avec deux mois de décal
+ age : moins fraîche que le NFP.\n• Souvent publié à la même heure q
+ ue l'ISM : les deux chiffres se mélangent dans la réaction.\n• Révis
+ ions fréquentes du mois précédent.\n\n🧭 Contexte de la semaine\nSem
+ aine centrée sur l'emploi (JOLTS mardi\, inscriptions jeudi\, NFP vendre
+ di). L'inflation américaine est remontée ces derniers mois et la Fed a 
+ laissé ses taux inchangés en octobre : chaque chiffre d'emploi sera lu 
+ à travers la question « la Fed peut-elle desserrer ou doit-elle rester 
+ ferme ? ».
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 JOLTS – Offres d'emploi (oct.)
@@ -38,28 +42,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:claims-2026-12-03@macro-us-yanis
-DTSTAMP:20261128T004217Z
+DTSTAMP:20261128T161210Z
 DTSTART:20261203T133000Z
 DTEND:20261203T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage
-DESCRIPTION:📊 Ce que ça mesure\nLe nombre de nouvelles inscriptions a
- u chômage sur la semaine écoulée. C'est le thermomètre le plus rapide
-  du marché du travail (publié chaque jeudi).\n\n🔎 COMMENT LE LIRE\n
- • ATTENTION au sens : ici\, un chiffre PLUS BAS = bonne nouvelle pour l
- 'économie (moins de licenciements).\n• Plus bas que prévu → emploi 
- solide → Fed moins pressée de baisser → dollar en hausse\, Nasdaq/or
-  sous pression.\n• Plus haut que prévu → licenciements qui augmenten
- t → refroidissement → baisse des taux plus probable → dollar en bai
- sse\, actions et or soutenus.\n• Un seul chiffre compte peu : regarde l
- a tendance sur 3-4 semaines. Un passage durable au-dessus de ~250 000 ser
- ait un vrai signal de dégradation.\n\n💹 Ce qui réagit\nDollar\, taux
-  courts\, indices US (surtout en pré-ouverture à 14 h 30).\n\n⚠️ Pi
- èges\n• Très bruité : jours fériés\, météo\, fin d'année fausse
- nt les chiffres. La semaine suivant Thanksgiving (c'est le cas ici) est s
- ouvent irrégulière.\n• Deux jours avant le NFP\, le marché peut sur-
- réagir puis tout reprendre vendredi.\n\n🧭 Contexte de la semaine\nDer
- nier indice avant le rapport sur l'emploi de vendredi : il sert à ajuste
- r les paris sur le NFP.
+DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que 
+ ça mesure\nLe nombre de nouvelles inscriptions au chômage sur la semain
+ e écoulée. Le thermomètre le plus rapide du marché du travail (chaque
+  jeudi).\n\n🔎 COMMENT LE LIRE\n• ATTENTION au sens : ici\, un chiffr
+ e PLUS BAS = bonne nouvelle pour l'économie (moins de licenciements).\n
+ • Plus bas que prévu → emploi solide → Fed moins pressée de baiss
+ er → dollar ↑\, Nasdaq / or sous pression.\n• Plus haut que prévu 
+ → licenciements en hausse → refroidissement → baisse des taux plus 
+ probable → dollar ↓\, actions et or soutenus.\n• Un seul chiffre co
+ mpte peu : regarde la tendance sur 3-4 semaines. Un passage durable au-de
+ ssus de ~250 000 serait un vrai signal de dégradation.\n\n💹 Ce qui r
+ éagit\nDollar\, taux courts\, indices US (surtout en pré-ouverture).\n\
+ n⚠️ Pièges\n• Très bruité : jours fériés\, météo\, fin d'ann
+ ée faussent les chiffres.\n• La semaine d'un NFP\, le marché peut sur
+ -réagir le jeudi puis tout reprendre le vendredi.\n\n🧭 Contexte de la
+  semaine\nSemaine qui suit Thanksgiving : chiffre souvent irrégulier. De
+ rnier indice avant le rapport sur l'emploi de vendredi\, il sert à ajust
+ er les paris sur le NFP.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 Inscriptions hebdo au chômage
