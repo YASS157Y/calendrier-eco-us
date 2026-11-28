@@ -2,8 +2,8 @@ name: Calendrier eco US
 
 on:
   schedule:
-    # Dimanche 17:05 UTC (18:05 Paris l'hiver, 19:05 l'été) : nouvelle semaine
-    - cron: "5 17 * * 0"
+    # Dimanche 12:33 UTC (13:33 Paris l'hiver, 14:33 l'été) : nouvelle semaine, avant le contrôle Claude de 15:03
+    - cron: "33 12 * * 0"
     # Du lundi au vendredi 05:05 UTC : mise à jour si un horaire change
     - cron: "5 5 * * 1-5"
   workflow_dispatch:

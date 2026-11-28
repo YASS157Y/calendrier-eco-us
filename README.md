@@ -9,8 +9,8 @@ Publications économiques américaines importantes, publiées sous forme de cale
 | `ics/fed-discours-decisions.ics` | Discours du président de la Fed, discours FOMC à impact élevé | 30 min avant |
 
 ## Fonctionnement
-- **GitHub Actions** (`.github/workflows/calendrier.yml`) lit le flux Forex Factory chaque dimanche à 17:05 UTC (puis chaque matin de semaine), filtre les indicateurs, convertit les heures de New York vers Paris date par date (changements d'heure gérés) et republie les fichiers.
-- **Claude** (tâche du dimanche soir) vérifie le résultat, ajoute le « contexte de la semaine » dans `data/context.json`, régénère avec `python scripts/build_calendars.py --offline` et signale tout échec.
+- **GitHub Actions** (`.github/workflows/calendrier.yml`) lit le flux Forex Factory chaque dimanche à 12:33 UTC (13:33 Paris l'hiver, 14:33 l'été) (puis chaque matin de semaine), filtre les indicateurs, convertit les heures de New York vers Paris date par date (changements d'heure gérés) et republie les fichiers.
+- **Claude** (tâche du dimanche à 15:03, heure de Paris) vérifie le résultat, ajoute le « contexte de la semaine » dans `data/context.json`, régénère avec `python scripts/build_calendars.py --offline` et signale tout échec.
 - Les notes « comment le lire » de chaque indicateur sont dans `notes/`.
 
 Données : Forex Factory (flux public). Aucune donnée personnelle dans ce dépôt.
