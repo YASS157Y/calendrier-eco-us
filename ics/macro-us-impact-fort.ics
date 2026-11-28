@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Macro US//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Macro US · Impact fort
+BEGIN:VEVENT
+UID:nfp-2026-12-04@macro-us-yanis
+DTSTAMP:20261128T004217Z
+DTSTART:20261204T133000Z
+DTEND:20261204T140000Z
+SUMMARY:🇺🇸 NFP – Rapport sur l'emploi (nov.)
+DESCRIPTION:📊 Ce que ça mesure\nLe rapport mensuel sur l'emploi (nove
+ mbre) : créations d'emplois hors agriculture (NFP)\, taux de chômage et
+  salaire horaire moyen. Tout sort en même temps à 14 h 30.\n\n🔎 COMM
+ ENT LE LIRE\nLe marché attend un net ralentissement des embauches par ra
+ pport au mois dernier\, avec un chômage stable. Donc :\n• NFP nettemen
+ t au-dessus de l'attendu + salaires en hausse → économie qui tient\, r
+ isque d'inflation → la Fed reste ferme → dollar ↑\, taux ↑\, Nasd
+ aq ↓\, or ↓.\n• NFP en dessous + chômage qui monte → refroidisse
+ ment confirmé → baisse des taux plus probable → dollar ↓\, Nasdaq 
+ ↑\, or ↑.\n• Signaux contradictoires (ex. NFP fort mais chômage en
+  hausse) → mouvements en zigzag : attends que la tendance se dessine.\n
+ • Le SALAIRE HORAIRE est souvent aussi important que le NFP en ce momen
+ t : c'est lui qui alimente l'inflation. Salaires au-dessus de l'attendu =
+  lecture « hawkish » même avec un NFP faible.\n\n💹 Ce qui réagit\n
+ Tout : dollar (DXY\, EUR/USD\, USD/JPY)\, taux à 2 et 10 ans\, Nasdaq / 
+ S&P 500\, or\, Bitcoin.\n\n⚠️ Pièges\n• RÉVISIONS des deux mois p
+ récédents : une grosse révision à la baisse peut annuler un bon chiff
+ re du mois.\n• Les 1 à 5 premières minutes = spread énorme\, mèches
+  dans les deux sens\, faux départs. Éviter d'entrer pile à 14 h 30.\n
+ • Le marché ouvre à 15 h 30 : une deuxième vague de mouvement est fr
+ équente à l'ouverture.\n\n🧭 Contexte de la semaine\nC'est LE chiffre
+  de la semaine. L'inflation américaine est repartie à la hausse ces der
+ niers mois et la Fed n'a pas baissé ses taux en octobre : un emploi soli
+ de renforcerait le camp de ceux qui veulent rester fermes (certains analy
+ stes parlent même d'une hausse en décembre). La prochaine réunion de l
+ a Fed approche\, ce rapport pèsera lourd dans sa décision.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇺🇸 NFP – Rapport sur l'emploi (nov.)
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇺🇸 NFP – Rapport sur l'emploi (nov.)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

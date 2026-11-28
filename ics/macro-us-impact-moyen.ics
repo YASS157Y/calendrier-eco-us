@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Macro US//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Macro US · Impact moyen
+BEGIN:VEVENT
+UID:jolts-2026-12-01@macro-us-yanis
+DTSTAMP:20261128T004217Z
+DTSTART:20261201T150000Z
+DTEND:20261201T151500Z
+SUMMARY:🇺🇸 JOLTS – Offres d'emploi (oct.)
+DESCRIPTION:📊 Ce que ça mesure\nLe nombre d'offres d'emploi non pourv
+ ues aux États-Unis (octobre). C'est la « demande » de travail des entr
+ eprises.\n\n🔎 COMMENT LE LIRE\n• Au-dessus de l'attendu → marché 
+ du travail encore tendu → pression sur les salaires → la Fed a moins 
+ de raisons de baisser ses taux (voire plus de raisons de rester ferme). L
+ ecture plutôt haussière pour le dollar\, baissière pour le Nasdaq et l
+ 'or.\n• En dessous → les entreprises lèvent le pied sur l'embauche 
+ → refroidissement → scénario de baisse des taux plus crédible. Doll
+ ar plus faible\, actions tech et or soutenus.\n• Regarde aussi le taux 
+ de démissions (« quits ») dans le détail : s'il baisse\, les salarié
+ s n'osent plus changer d'emploi = signe de faiblesse.\n• Cette semaine\
+ , il sert de « mise en bouche » avant le NFP de vendredi.\n\n💹 Ce qu
+ i réagit\nDollar (DXY\, EUR/USD)\, taux à 10 ans\, Nasdaq / S&P 500\, o
+ r.\n\n⚠️ Pièges\n• Il porte sur octobre : donnée avec un mois de 
+ retard de plus que le NFP.\n• Publié à la même heure que l'ISM manuf
+ acturier (16 h) : les deux chiffres se mélangent dans la réaction\, ne 
+ conclus pas trop vite.\n• Révisions fréquentes du mois précédent.\n
+ \n🧭 Contexte de la semaine\nSemaine centrée sur l'emploi (JOLTS mardi
+ \, inscriptions jeudi\, NFP vendredi). L'inflation reste le sujet qui fâ
+ che : le marché va lire chaque chiffre d'emploi à travers « la Fed peu
+ t-elle desserrer ou doit-elle rester ferme ? ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇺🇸 JOLTS – Offres d'emploi (oct.)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2026-12-03@macro-us-yanis
+DTSTAMP:20261128T004217Z
+DTSTART:20261203T133000Z
+DTEND:20261203T134500Z
+SUMMARY:🇺🇸 Inscriptions hebdo au chômage
+DESCRIPTION:📊 Ce que ça mesure\nLe nombre de nouvelles inscriptions a
+ u chômage sur la semaine écoulée. C'est le thermomètre le plus rapide
+  du marché du travail (publié chaque jeudi).\n\n🔎 COMMENT LE LIRE\n
+ • ATTENTION au sens : ici\, un chiffre PLUS BAS = bonne nouvelle pour l
+ 'économie (moins de licenciements).\n• Plus bas que prévu → emploi 
+ solide → Fed moins pressée de baisser → dollar en hausse\, Nasdaq/or
+  sous pression.\n• Plus haut que prévu → licenciements qui augmenten
+ t → refroidissement → baisse des taux plus probable → dollar en bai
+ sse\, actions et or soutenus.\n• Un seul chiffre compte peu : regarde l
+ a tendance sur 3-4 semaines. Un passage durable au-dessus de ~250 000 ser
+ ait un vrai signal de dégradation.\n\n💹 Ce qui réagit\nDollar\, taux
+  courts\, indices US (surtout en pré-ouverture à 14 h 30).\n\n⚠️ Pi
+ èges\n• Très bruité : jours fériés\, météo\, fin d'année fausse
+ nt les chiffres. La semaine suivant Thanksgiving (c'est le cas ici) est s
+ ouvent irrégulière.\n• Deux jours avant le NFP\, le marché peut sur-
+ réagir puis tout reprendre vendredi.\n\n🧭 Contexte de la semaine\nDer
+ nier indice avant le rapport sur l'emploi de vendredi : il sert à ajuste
+ r les paris sur le NFP.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇺🇸 Inscriptions hebdo au chômage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
