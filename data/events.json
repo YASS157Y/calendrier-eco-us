@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-11-28T16:12:36Z",
-  "feed_week": "2026-11-22 → 2026-11-27",
+  "updated_utc": "2026-11-29T13:37:21Z",
+  "feed_week": "2026-11-29 → 2026-12-04",
   "new_this_run": [
-    "pce-2026-11-25@macro-us-yanis",
-    "gdp-2026-11-25@macro-us-yanis",
-    "claims-2026-11-25@macro-us-yanis"
+    "jolts-2026-12-01@macro-us-yanis",
+    "claims-2026-12-03@macro-us-yanis",
+    "nfp-2026-12-04@macro-us-yanis"
   ],
   "events": [
     {
