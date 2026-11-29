@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:claims-2026-11-25@macro-us-yanis
-DTSTAMP:20261129T133721Z
+DTSTAMP:20261129T140438Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -39,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jolts-2026-12-01@macro-us-yanis
-DTSTAMP:20261129T133721Z
+DTSTAMP:20261129T140438Z
 DTSTART:20261201T150000Z
 DTEND:20261201T151500Z
 SUMMARY:🇺🇸 JOLTS – Offres d'emploi (oct.) #ECO
@@ -58,13 +58,14 @@ DESCRIPTION:🕒 16:00 heure de Paris (10:00 à New York)\n\n📊 Ce que
  q / S&P 500\, or.\n\n⚠️ Pièges\n• Donnée avec deux mois de décal
  age : moins fraîche que le NFP.\n• Souvent publié à la même heure q
  ue l'ISM : les deux chiffres se mélangent dans la réaction.\n• Révis
- ions fréquentes du mois précédent.\n\n🧭 Contexte de la semaine\nSem
- aine centrée sur l'emploi (JOLTS mardi\, inscriptions jeudi\, NFP vendre
- di). L'inflation américaine est remontée ces derniers mois et la Fed a 
- laissé ses taux inchangés en octobre : chaque chiffre d'emploi sera lu 
- à travers la question « la Fed peut-elle desserrer ou doit-elle rester 
- ferme ? ».\n\n🔎 Tape #ECO dans la recherche de l'agenda pour voir tou
- tes les publications.
+ ions fréquentes du mois précédent.\n\n🧭 Contexte de la semaine\nOuv
+ erture d'une semaine centrée sur l'emploi (JOLTS mardi\, inscriptions je
+ udi\, NFP vendredi). La Fed a maintenu ses taux à 3\,75–4 % fin octobr
+ e\, avec deux membres qui voulaient déjà une hausse\, car l'inflation e
+ st remontée. Le marché attend des offres d'emploi en léger repli : un 
+ chiffre élevé signalerait un marché du travail encore tendu et aliment
+ erait les paris sur une hausse de taux en décembre.\n\n🔎 Tape #ECO da
+ ns la recherche de l'agenda pour voir toutes les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 JOLTS – Offres d'emploi (oct.)
@@ -73,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:claims-2026-12-03@macro-us-yanis
-DTSTAMP:20261129T133721Z
+DTSTAMP:20261129T140438Z
 DTSTART:20261203T133000Z
 DTEND:20261203T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -92,10 +93,11 @@ DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que
  n⚠️ Pièges\n• Très bruité : jours fériés\, météo\, fin d'ann
  ée faussent les chiffres.\n• La semaine d'un NFP\, le marché peut sur
  -réagir le jeudi puis tout reprendre le vendredi.\n\n🧭 Contexte de la
-  semaine\nSemaine qui suit Thanksgiving : chiffre souvent irrégulier. De
- rnier indice avant le rapport sur l'emploi de vendredi\, il sert à ajust
- er les paris sur le NFP.\n\n🔎 Tape #ECO dans la recherche de l'agenda 
- pour voir toutes les publications.
+  semaine\nSemaine qui suit Thanksgiving : chiffre souvent irrégulier à 
+ cause des ajustements saisonniers. Le marché attend des inscriptions tou
+ jours basses. Dernier indice avant le rapport sur l'emploi de vendredi\, 
+ il sert à ajuster les paris sur le NFP.\n\n🔎 Tape #ECO dans la recher
+ che de l'agenda pour voir toutes les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 Inscriptions hebdo au chômage
