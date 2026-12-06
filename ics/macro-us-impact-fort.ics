@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pce-2026-11-25@macro-us-yanis
-DTSTAMP:20261204T060026Z
+DTSTAMP:20261206T133549Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
 SUMMARY:🇺🇸 PCE core – Inflation (oct.) #ECO
@@ -42,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gdp-2026-11-25@macro-us-yanis
-DTSTAMP:20261204T060026Z
+DTSTAMP:20261206T133549Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
 SUMMARY:🇺🇸 PIB – Croissance (2e estimation) #ECO
@@ -77,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nfp-2026-12-04@macro-us-yanis
-DTSTAMP:20261204T060026Z
+DTSTAMP:20261206T133549Z
 DTSTART:20261204T133000Z
 DTEND:20261204T140000Z
 SUMMARY:🇺🇸 NFP – Rapport sur l'emploi (nov.) #ECO
@@ -116,6 +116,85 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 NFP – Rapport sur l'emploi (nov.)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fomc-2026-12-09@macro-us-yanis
+DTSTAMP:20261206T133549Z
+DTSTART:20261209T190000Z
+DTEND:20261209T203000Z
+SUMMARY:🇺🇸 FED – Décision sur les taux #ECO
+DESCRIPTION:🕒 20:00 heure de Paris (14:00 à New York)\n\n📊 Ce que 
+ ça mesure\nLa décision de la Réserve fédérale sur son taux directeur
+ \, avec le communiqué. Conférence de presse du président de la Fed 30 
+ minutes après.\n\n🔎 COMMENT LE LIRE\n• La décision elle-même est 
+ en général déjà anticipée : ce qui compte\, c'est la SURPRISE par ra
+ pport à ce que le marché attend\, et le ton du communiqué.\n• Ton «
+  hawkish » (ferme : inflation trop haute\, pas de baisse rapide) → dol
+ lar ↑\, taux ↑\, Nasdaq ↓\, or ↓.\n• Ton « dovish » (accommod
+ ant : inquiétude sur l'emploi\, baisses à venir) → dollar ↓\, Nasda
+ q ↑\, or ↑\, crypto ↑.\n• Lors des réunions trimestrielles (mars
+ \, juin\, septembre\, décembre)\, regarde le « dot plot » : le nombre 
+ de baisses prévues par les membres.\n• Les votes dissidents indiquent 
+ si la Fed est divisée.\n\n💹 Ce qui réagit\nTout : dollar\, taux\, in
+ dices US\, or\, Bitcoin. Réaction souvent en deux temps (communiqué\, p
+ uis conférence).\n\n⚠️ Pièges\n• Le premier mouvement au communiq
+ ué est souvent effacé pendant la conférence de presse : ne pas se pré
+ cipiter.\n• Volatilité jusqu'à la clôture de Wall Street (22 h Paris
+  en temps normal).\n• Liquidité faible le soir en Europe : spreads plu
+ s larges.\n\n🧭 Contexte de la semaine\nContexte non ajouté cette sema
+ ine (voir le compte rendu du dimanche).\n\n🔎 Tape #ECO dans la recherc
+ he de l'agenda pour voir toutes les publications.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇺🇸 FED – Décision sur les taux
+TRIGGER:-PT300M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇺🇸 FED – Décision sur les taux
+TRIGGER:-PT120M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇺🇸 FED – Décision sur les taux
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-2026-12-10@macro-us-yanis
+DTSTAMP:20261206T133549Z
+DTSTART:20261210T133000Z
+DTEND:20261210T134500Z
+SUMMARY:🇺🇸 CPI – Inflation (nov.) #ECO
+DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que 
+ ça mesure\nL'inflation des prix à la consommation (CPI) : version total
+ e et version « core » (hors énergie et alimentation)\, sur un mois et 
+ sur un an.\n\n🔎 COMMENT LE LIRE\n• Le CORE mensuel (m/m) est le chif
+ fre que le marché regarde en premier : c'est la tendance de fond que sui
+ t la Fed.\n• Au-dessus de l'attendu (même de 0\,1 pt) → inflation pl
+ us collante → la Fed reste ferme ou durcit → dollar ↑\, taux ↑\, 
+ Nasdaq ↓\, or ↓\, crypto ↓.\n• En dessous → désinflation → b
+ aisse des taux plus probable → dollar ↓\, Nasdaq ↑\, or ↑.\n• S
+ i le total et le core vont dans des sens opposés\, c'est le core qui l'e
+ mporte presque toujours.\n\n💹 Ce qui réagit\nTaux à 2 ans (très sen
+ sible)\, dollar\, Nasdaq / S&P 500\, or\, Bitcoin.\n\n⚠️ Pièges\n•
+  Un écart de 0\,1 pt suffit à faire bouger fortement le marché : ne so
+ us-estime pas un « petit » écart.\n• Regarde le détail logement («
+  shelter ») et services : c'est là que se cache l'inflation persistante
+ .\n• Spread et mèches violentes dans les premières minutes.\n\n🧭 C
+ ontexte de la semaine\nContexte non ajouté cette semaine (voir le compte
+  rendu du dimanche).\n\n🔎 Tape #ECO dans la recherche de l'agenda pour
+  voir toutes les publications.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇺🇸 CPI – Inflation (nov.)
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇺🇸 CPI – Inflation (nov.)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

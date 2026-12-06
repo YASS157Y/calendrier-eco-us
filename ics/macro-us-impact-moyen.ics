@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:claims-2026-11-25@macro-us-yanis
-DTSTAMP:20261204T060026Z
+DTSTAMP:20261206T133549Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -39,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jolts-2026-12-01@macro-us-yanis
-DTSTAMP:20261204T060026Z
+DTSTAMP:20261206T133549Z
 DTSTART:20261201T150000Z
 DTEND:20261201T151500Z
 SUMMARY:🇺🇸 JOLTS – Offres d'emploi (oct.) #ECO
@@ -74,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:claims-2026-12-03@macro-us-yanis
-DTSTAMP:20261204T060026Z
+DTSTAMP:20261206T133549Z
 DTSTART:20261203T133000Z
 DTEND:20261203T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -98,6 +98,36 @@ DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que
  jours basses. Dernier indice avant le rapport sur l'emploi de vendredi\, 
  il sert à ajuster les paris sur le NFP.\n\n🔎 Tape #ECO dans la recher
  che de l'agenda pour voir toutes les publications.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇺🇸 Inscriptions hebdo au chômage
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2026-12-10@macro-us-yanis
+DTSTAMP:20261206T133549Z
+DTSTART:20261210T133000Z
+DTEND:20261210T134500Z
+SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
+DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que 
+ ça mesure\nLe nombre de nouvelles inscriptions au chômage sur la semain
+ e écoulée. Le thermomètre le plus rapide du marché du travail (chaque
+  jeudi).\n\n🔎 COMMENT LE LIRE\n• ATTENTION au sens : ici\, un chiffr
+ e PLUS BAS = bonne nouvelle pour l'économie (moins de licenciements).\n
+ • Plus bas que prévu → emploi solide → Fed moins pressée de baiss
+ er → dollar ↑\, Nasdaq / or sous pression.\n• Plus haut que prévu 
+ → licenciements en hausse → refroidissement → baisse des taux plus 
+ probable → dollar ↓\, actions et or soutenus.\n• Un seul chiffre co
+ mpte peu : regarde la tendance sur 3-4 semaines. Un passage durable au-de
+ ssus de ~250 000 serait un vrai signal de dégradation.\n\n💹 Ce qui r
+ éagit\nDollar\, taux courts\, indices US (surtout en pré-ouverture).\n\
+ n⚠️ Pièges\n• Très bruité : jours fériés\, météo\, fin d'ann
+ ée faussent les chiffres.\n• La semaine d'un NFP\, le marché peut sur
+ -réagir le jeudi puis tout reprendre le vendredi.\n\n🧭 Contexte de la
+  semaine\nContexte non ajouté cette semaine (voir le compte rendu du dim
+ anche).\n\n🔎 Tape #ECO dans la recherche de l'agenda pour voir toutes 
+ les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 Inscriptions hebdo au chômage

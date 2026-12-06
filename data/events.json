@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-04T06:00:26Z",
-  "feed_week": "2026-11-29 → 2026-12-04",
+  "updated_utc": "2026-12-06T13:35:49Z",
+  "feed_week": "2026-12-06 → 2026-12-11",
   "new_this_run": [
-    "jolts-2026-12-01@macro-us-yanis",
-    "claims-2026-12-03@macro-us-yanis",
-    "nfp-2026-12-04@macro-us-yanis"
+    "fomc-2026-12-09@macro-us-yanis",
+    "cpi-2026-12-10@macro-us-yanis",
+    "claims-2026-12-10@macro-us-yanis"
   ],
   "events": [
     {
@@ -94,6 +94,55 @@
         "Average Hourly Earnings m/m",
         "Non-Farm Employment Change",
         "Unemployment Rate"
+      ]
+    },
+    {
+      "uid": "fomc-2026-12-09@macro-us-yanis",
+      "key": "fomc",
+      "calendar": "fort",
+      "duration": 90,
+      "alarms": [
+        300,
+        120,
+        30
+      ],
+      "start_utc": "2026-12-09T19:00:00Z",
+      "title": "🇺🇸 FED – Décision sur les taux",
+      "lines": [
+        "Federal Funds Rate",
+        "FOMC Statement"
+      ]
+    },
+    {
+      "uid": "cpi-2026-12-10@macro-us-yanis",
+      "key": "cpi",
+      "calendar": "fort",
+      "duration": 15,
+      "alarms": [
+        60,
+        30
+      ],
+      "start_utc": "2026-12-10T13:30:00Z",
+      "title": "🇺🇸 CPI – Inflation (nov.)",
+      "lines": [
+        "Core CPI m/m",
+        "Core CPI y/y",
+        "CPI m/m",
+        "CPI y/y"
+      ]
+    },
+    {
+      "uid": "claims-2026-12-10@macro-us-yanis",
+      "key": "claims",
+      "calendar": "moyen",
+      "duration": 15,
+      "alarms": [
+        30
+      ],
+      "start_utc": "2026-12-10T13:30:00Z",
+      "title": "🇺🇸 Inscriptions hebdo au chômage",
+      "lines": [
+        "Unemployment Claims"
       ]
     }
   ]
