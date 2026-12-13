@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:claims-2026-11-25@macro-us-yanis
-DTSTAMP:20261213T135615Z
+DTSTAMP:20261213T140409Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -39,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jolts-2026-12-01@macro-us-yanis
-DTSTAMP:20261213T135615Z
+DTSTAMP:20261213T140409Z
 DTSTART:20261201T150000Z
 DTEND:20261201T151500Z
 SUMMARY:🇺🇸 JOLTS – Offres d'emploi (oct.) #ECO
@@ -74,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:claims-2026-12-03@macro-us-yanis
-DTSTAMP:20261213T135615Z
+DTSTAMP:20261213T140409Z
 DTSTART:20261203T133000Z
 DTEND:20261203T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -106,7 +106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:claims-2026-12-10@macro-us-yanis
-DTSTAMP:20261213T135615Z
+DTSTAMP:20261213T140409Z
 DTSTART:20261210T133000Z
 DTEND:20261210T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -139,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ppi-2026-12-15@macro-us-yanis
-DTSTAMP:20261213T135615Z
+DTSTAMP:20261213T140409Z
 DTSTART:20261215T133000Z
 DTEND:20261215T134500Z
 SUMMARY:🇺🇸 PPI – Prix à la production (nov.) #ECO
@@ -156,9 +156,17 @@ DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que
  énéral moins fort que le CPI).\n\n⚠️ Pièges\n• Très volatil (é
  nergie\, marges du commerce) : préfère le core.\n• S'il sort juste av
  ant ou après le CPI\, c'est souvent le CPI qui domine la réaction.\n\n
- 🧭 Contexte de la semaine\nContexte non ajouté cette semaine (voir le 
- compte rendu du dimanche).\n\n🔎 Tape #ECO dans la recherche de l'agend
- a pour voir toutes les publications.
+ 🧭 Contexte de la semaine\nPremier chiffre d'inflation après la hausse
+  de taux de la Fed du 9 décembre (fourchette 4\,00 %-4\,25 %) et après 
+ un CPI de novembre partagé : global tiré vers le bas par l'essence\, so
+ us-jacent encore en accélération sur un an. Le marché attend des prix 
+ à la production modérés sur le global grâce à l'énergie\, mais rega
+ rdera surtout le PPI hors énergie et alimentation\, qui alimente l'estim
+ ation du PCE core de novembre. Un PPI sous-jacent ferme renforcerait les 
+ paris sur une nouvelle hausse dès janvier\, déjà jugée très probable
+  par le marché \; un chiffre sage donnerait un peu d'air à la Fed de Ke
+ vin Warsh.\n\n🔎 Tape #ECO dans la recherche de l'agenda pour voir tout
+ es les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 PPI – Prix à la production (nov.)
@@ -167,7 +175,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:claims-2026-12-17@macro-us-yanis
-DTSTAMP:20261213T135615Z
+DTSTAMP:20261213T140409Z
 DTSTART:20261217T133000Z
 DTEND:20261217T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -186,9 +194,14 @@ DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que
  n⚠️ Pièges\n• Très bruité : jours fériés\, météo\, fin d'ann
  ée faussent les chiffres.\n• La semaine d'un NFP\, le marché peut sur
  -réagir le jeudi puis tout reprendre le vendredi.\n\n🧭 Contexte de la
-  semaine\nContexte non ajouté cette semaine (voir le compte rendu du dim
- anche).\n\n🔎 Tape #ECO dans la recherche de l'agenda pour voir toutes 
- les publications.
+  semaine\nLes inscriptions hebdomadaires restent à des niveaux historiqu
+ ement très bas\, alors que l'emploi salarié a reculé en novembre : le 
+ marché du travail embauche peu mais licencie peu. Le marché attend un c
+ hiffre toujours bas \; seule une hausse nette et durable des licenciement
+ s ferait douter la Fed\, qui a signalé au moins deux hausses supplément
+ aires en 2027. Un chiffre encore très bas conforte le scénario d'une Fe
+ d qui continue de resserrer.\n\n🔎 Tape #ECO dans la recherche de l'age
+ nda pour voir toutes les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 Inscriptions hebdo au chômage
