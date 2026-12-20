@@ -1,9 +1,10 @@
 {
-  "updated_utc": "2026-12-18T05:41:24Z",
-  "feed_week": "2026-12-13 → 2026-12-18",
+  "updated_utc": "2026-12-20T13:21:01Z",
+  "feed_week": "2026-12-20 → 2026-12-25",
   "new_this_run": [
-    "ppi-2026-12-15@macro-us-yanis",
-    "claims-2026-12-17@macro-us-yanis"
+    "pce-2026-12-23@macro-us-yanis",
+    "gdp-2026-12-23@macro-us-yanis",
+    "claims-2026-12-24@macro-us-yanis"
   ],
   "events": [
     {
@@ -168,6 +169,50 @@
         30
       ],
       "start_utc": "2026-12-17T13:30:00Z",
+      "title": "🇺🇸 Inscriptions hebdo au chômage",
+      "lines": [
+        "Unemployment Claims"
+      ]
+    },
+    {
+      "uid": "pce-2026-12-23@macro-us-yanis",
+      "key": "pce",
+      "calendar": "fort",
+      "duration": 15,
+      "alarms": [
+        60,
+        30
+      ],
+      "start_utc": "2026-12-23T13:30:00Z",
+      "title": "🇺🇸 PCE core – Inflation (nov.)",
+      "lines": [
+        "Core PCE Price Index m/m"
+      ]
+    },
+    {
+      "uid": "gdp-2026-12-23@macro-us-yanis",
+      "key": "gdp",
+      "calendar": "fort",
+      "duration": 15,
+      "alarms": [
+        60,
+        30
+      ],
+      "start_utc": "2026-12-23T13:30:00Z",
+      "title": "🇺🇸 PIB – Croissance (estimation finale)",
+      "lines": [
+        "Final GDP q/q"
+      ]
+    },
+    {
+      "uid": "claims-2026-12-24@macro-us-yanis",
+      "key": "claims",
+      "calendar": "moyen",
+      "duration": 15,
+      "alarms": [
+        30
+      ],
+      "start_utc": "2026-12-24T13:30:00Z",
       "title": "🇺🇸 Inscriptions hebdo au chômage",
       "lines": [
         "Unemployment Claims"
