@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:claims-2026-11-25@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -39,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jolts-2026-12-01@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261201T150000Z
 DTEND:20261201T151500Z
 SUMMARY:🇺🇸 JOLTS – Offres d'emploi (oct.) #ECO
@@ -74,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:claims-2026-12-03@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261203T133000Z
 DTEND:20261203T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -106,7 +106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:claims-2026-12-10@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261210T133000Z
 DTEND:20261210T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -139,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ppi-2026-12-15@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261215T133000Z
 DTEND:20261215T134500Z
 SUMMARY:🇺🇸 PPI – Prix à la production (nov.) #ECO
@@ -175,7 +175,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:claims-2026-12-17@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261217T133000Z
 DTEND:20261217T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -210,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:claims-2026-12-24@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261224T133000Z
 DTEND:20261224T134500Z
 SUMMARY:🇺🇸 Inscriptions hebdo au chômage #ECO
@@ -229,9 +229,15 @@ DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que
  n⚠️ Pièges\n• Très bruité : jours fériés\, météo\, fin d'ann
  ée faussent les chiffres.\n• La semaine d'un NFP\, le marché peut sur
  -réagir le jeudi puis tout reprendre le vendredi.\n\n🧭 Contexte de la
-  semaine\nContexte non ajouté cette semaine (voir le compte rendu du dim
- anche).\n\n🔎 Tape #ECO dans la recherche de l'agenda pour voir toutes 
- les publications.
+  semaine\nPublication le jour de la veille de Noël\, avec clôture antic
+ ipée de Wall Street et liquidité très faible : les mouvements peuvent 
+ être exagérés. Les inscriptions sont à des plus bas historiques (moye
+ nne sur quatre semaines au plus bas depuis des décennies) et les semaine
+ s de fêtes sont souvent faussées par les ajustements saisonniers. Le ma
+ rché attend un chiffre toujours bas\, qui conforte le scénario d'une Fe
+ d qui continue de resserrer. Vérifier l'heure : le Département du Trava
+ il avance parfois la publication en semaine de fête.\n\n🔎 Tape #ECO d
+ ans la recherche de l'agenda pour voir toutes les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 Inscriptions hebdo au chômage

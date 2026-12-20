@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pce-2026-11-25@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
 SUMMARY:🇺🇸 PCE core – Inflation (oct.) #ECO
@@ -42,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gdp-2026-11-25@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
 SUMMARY:🇺🇸 PIB – Croissance (2e estimation) #ECO
@@ -77,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nfp-2026-12-04@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261204T133000Z
 DTEND:20261204T140000Z
 SUMMARY:🇺🇸 NFP – Rapport sur l'emploi (nov.) #ECO
@@ -121,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-2026-12-09@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261209T190000Z
 DTEND:20261209T203000Z
 SUMMARY:🇺🇸 FED – Décision sur les taux #ECO
@@ -171,7 +171,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cpi-2026-12-10@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261210T133000Z
 DTEND:20261210T134500Z
 SUMMARY:🇺🇸 CPI – Inflation (nov.) #ECO
@@ -212,7 +212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pce-2026-12-23@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261223T133000Z
 DTEND:20261223T134500Z
 SUMMARY:🇺🇸 PCE core – Inflation (nov.) #ECO
@@ -229,9 +229,16 @@ DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que
  .\n\n⚠️ Pièges\n• Publié en même temps que les revenus et dépen
  ses des ménages : une consommation très forte peut changer la lecture.\
  n• Le chiffre annuel est surtout comparé à la cible de 2 % de la Fed.
- \n\n🧭 Contexte de la semaine\nContexte non ajouté cette semaine (voir
-  le compte rendu du dimanche).\n\n🔎 Tape #ECO dans la recherche de l'a
- genda pour voir toutes les publications.
+ \n\n🧭 Contexte de la semaine\nDernière lecture de l'indicateur d'infl
+ ation préféré de la Fed avant la réunion du 27 janvier\, publiée exc
+ eptionnellement un mercredi à cause de Noël. Après un CPI de novembre 
+ sage mais un PPI core nettement plus chaud que prévu\, le marché attend
+  un PCE core stable sur un an\, toujours bien au-dessus de 2 %\, avec un 
+ risque de surprise à la hausse sur le mensuel. La Fed a relevé ses taux
+  en décembre (deuxième hausse de 2026) et le marché price déjà en gr
+ ande partie une nouvelle hausse en janvier : un chiffre chaud la rendrait
+  quasi certaine\, un chiffre mou relancerait le doute.\n\n🔎 Tape #ECO 
+ dans la recherche de l'agenda pour voir toutes les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 PCE core – Inflation (nov.)
@@ -245,7 +252,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gdp-2026-12-23@macro-us-yanis
-DTSTAMP:20261220T132101Z
+DTSTAMP:20261220T140428Z
 DTSTART:20261223T133000Z
 DTEND:20261223T134500Z
 SUMMARY:🇺🇸 PIB – Croissance (estimation finale) #ECO
@@ -264,9 +271,14 @@ DESCRIPTION:🕒 14:30 heure de Paris (08:30 à New York)\n\n📊 Ce que
  èges\n• Les stocks et le commerce extérieur peuvent fausser le chiffr
  e principal : la « demande finale » est plus parlante.\n• Souvent pub
  lié en même temps que d'autres chiffres (inscriptions au chômage\, PCE
-  trimestriel).\n\n🧭 Contexte de la semaine\nContexte non ajouté cette
-  semaine (voir le compte rendu du dimanche).\n\n🔎 Tape #ECO dans la re
- cherche de l'agenda pour voir toutes les publications.
+  trimestriel).\n\n🧭 Contexte de la semaine\nTroisième et dernière es
+ timation de la croissance du 3e trimestre\, publiée en même temps que l
+ e PCE : elle bouge rarement beaucoup et sera éclipsée par l'inflation. 
+ Le marché s'attend à une confirmation d'une activité solide. Seule une
+  révision marquée (à la hausse comme à la baisse) ou une révision de
+ s prix du PIB changerait la lecture d'une Fed qui resserre face à une é
+ conomie qui tient.\n\n🔎 Tape #ECO dans la recherche de l'agenda pour v
+ oir toutes les publications.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇺🇸 PIB – Croissance (estimation finale)
